@@ -1,4 +1,5 @@
-#Functions:
+# Functions:
+
 void setDeviceName(String DevName); //Sets device name. Important for Data collection.
 
 String getDeviceName(); //outputs DeviceName
