@@ -1,29 +1,31 @@
 # Functions:
 
-void setDeviceName(String DevName); //Sets device name. Important for Data collection.
+## void setDeviceName(String DevName); 
+Sets device name. Important for Data collection.
 
-String getDeviceName(); //outputs DeviceName
+## String getDeviceName(); 
+outputs DeviceName
 
-void setVersion(String ver); //Sets Version of your program.
+## void setVersion(String ver); 
+Sets Version of your program.
 
-String getVersion(); //outputs Version of your program.
+## String getVersion(); 
+outputs Version of your program.
 
-void setDlLink(String DLL); //Set your webserver link and location of the files (more about that in the chapter "Update Server")
+## void setDlLink(String DLL);
+Set your webserver link and location of the files (more about that in the chapter "Update Server")
 
-String getDlLink(); //outputs Server link
+## String getDlLink();
+outputs Server link
 
-void setDevLink(String DEL); //Set your webserver link and location of the developer files (more about that in the chapter "Update Server") [optional]
+## void setBetaState(bool sbeta); 
+setting if beta should be downloaded instead of stable (default: false)(more about that in the chapter "Update Server")
 
-String getDevLink(); //outputs developer server link
+## bool getBetaState();
+outputs Beta setting state
 
-void setDevTag(String DTAG); //set devtag for your device [optional]
+## void setDevState(bool sdev);
+sets device into developer mode. Stable and Beta will be completely ignored. (default false)(more about that in the chapter "Update Server")
 
-String getDevTag(); //outputs devtag
-
-void setBetaState(bool sbeta); setting if beta should be downloaded instead of stable (default: false)(more about that in the chapter "Update Server")
-
-bool getBetaState(); //outputs Beta setting state
-
-void setDevState(bool sdev); //sets device into developer mode. Stable and Beta will be completely ignored. (default false)(more about that in the chapter "Update Server")
-
-bool getDevState(); //outputs Dev setting state
+## bool getDevState(); 
+outputs Dev setting state
