@@ -33,7 +33,7 @@ outputs Dev setting state
 ## String checkUpdate();
 Checks for a new version and generates download link. Needs to be executed first before performUpdate()
 ### Returns:
-```sh
+```
 "NO_VARIABLES_SET" // Error. necessary variables are not set. Please make sure you've set DeviceName, Version and DLlink
 "NO_UPDATE_AVAILABLE" // Check complete! No Update available!
 "UPDATE_AVAILABLE" // Check complete! Update available and link generated.
@@ -43,7 +43,7 @@ Checks for a new version and generates download link. Needs to be executed first
 ## String performUpdate();
 Performs update. Make sure you've run checkUpdate() before or else, it'll return a HTTP error. 
 ### Returns:
-```sh
+```
 "NO_VARIABLES_SET" // Error. necessary variables are not set. Please make sure you've set DeviceName, Version and DLlink
 "UPDATE_LOOP_DETECTED" // Version in sourcecode and filename weren't the same. An infinite updateloop was triggered, but blocked by UpdateLoopProtection. Updates are blocked for 24hours (or even shorter. When device gets rebooted, the timer resets). Please update the versions to the same version number.
 "UPDATE_LOOP_BLOCK" // The 24 hours block by the UpdateLoopProtection aren't over yet. Please wait or reboot the device.
