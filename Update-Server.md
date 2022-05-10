@@ -24,4 +24,5 @@ You don't need to change the http Link in your sourcecode!!!! Leave it directed 
 Congrats! Now you got a Update server with 2 branches :)
 
 # Dev Mode (coming soon) 
-
+Dev Mode overrides the Update Check and instantly downloads "firmware.bin" in the dev folder. Useful for projects, which are in production.
+It is recommended to only enable it by another function or else, it'll download it everytime when performUpdate() is triggered, since there is no version check, so be careful.
