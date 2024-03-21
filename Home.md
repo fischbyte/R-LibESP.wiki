@@ -1,4 +1,4 @@
-Welcome to the R-Lib8266 and R-Lib32 wiki!
+Welcome to the R-LibESP wiki!
 This wiki is split in 3 main parts:
 - [WIFI functionality](https://github.com/timfischbach/R-Lib8266/wiki/WiFi-Functionality)
 - [Update functionality](https://github.com/timfischbach/R-Lib8266/wiki/Update-functionality)
